@@ -1,0 +1,34 @@
+# Cryptographic keys (sensitive!)
+/keys/
+*.pem
+
+# Test files and encrypted data
+/test_file_dir/
+*.enc
+*.sig
+
+# Virtual environment
+/.venv/
+/venv/
+
+# IDE
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.Python
+.pytest_cache/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
